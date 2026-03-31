@@ -1,0 +1,1 @@
+# go-ast-rule-extractor
